@@ -300,7 +300,7 @@ class _MyMapScreenState extends State<MyMapScreen> {
             child: GoogleMap(
               initialCameraPosition: const CameraPosition(
                 target: bwpLocation,
-                zoom: 13,
+                zoom: 14,
               ),
               markers: _markers,
               myLocationEnabled: true,
